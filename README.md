@@ -1,3 +1,7 @@
+> **Project Status: Inactive**
+>
+> This repository is no longer actively maintained and is being preserved for educational or historical reference.
+
 # DeFiScope
 
 DeFiScope aims to make blockchain data easy to understand and use, so more people can make smarter decisions. By providing clear, real-time insights into transactions, DeFi activity, and user behavior, we help users, developers, and investors truly understand what’s happening on the Scroll blockchain. Our goal is to turn complex data into simple, useful dashboards anyone can use. With better tools for analysis, more people can participate in the ecosystem, build better products, and invest with confidence. DeFiScope will empower the next wave of builders and users with the knowledge they need to make an impact.
@@ -110,5 +114,3 @@ npm run dev
 cd ../frontend
 npm start
 ```
-
-
